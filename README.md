@@ -1,16 +1,76 @@
-# React + Vite
+# GraphQL Zero Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive dashboard built with React, Vite, and GraphQL Zero API featuring glassmorphic UI components and real-time data visualization.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard Stats**: Dynamic analytics with glassmorphism effects
+- **Posts Management**: High-density editorial table with expandable rows
+- **Photos Gallery**: Image library with filtering and pagination
+- **Albums Collection**: Organized photo collections with metadata
+- **Comments System**: Interactive comment management
+- **Todos Tracking**: Task management interface
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React 19, Vite 8
+- **Routing**: React Router DOM 7
+- **Styling**: Inline styles with glassmorphism effects
+- **API**: GraphQL Zero (https://graphqlzero.almansi.me/api)
+- **Deployment**: Vercel-ready configuration
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+```
+
+## 🏃‍♂️ Development
+
+```bash
+npm run dev
+```
+
+## 🏗️ Build
+
+```bash
+npm run build
+```
+
+## 🚀 Deploy to Vercel
+
+1. Connect your repository to Vercel
+2. Vercel will automatically detect the React/Vite setup
+3. The `vercel.json` configuration handles SPA routing
+4. Deploy and enjoy your live dashboard!
+
+## 🎨 UI Features
+
+- **Glassmorphism Design**: Modern frosted glass effects
+- **Responsive Layout**: Adapts to all screen sizes
+- **Smooth Animations**: Hover effects and transitions
+- **Dynamic Data**: Real-time API integration
+- **Component Architecture**: Modular, reusable components
+
+## 📊 Dashboard Components
+
+- **Stats Cards**: Total Collections, Photos, Curators, Storage
+- **Data Tables**: Sortable, paginated data views
+- **Filter Systems**: Advanced search and filtering
+- **Progress Indicators**: Visual data representation
+
+## 🔧 Configuration
+
+The project includes `vercel.json` for optimal Vercel deployment:
+
+- SPA routing support
+- Cache control headers
+- 404 error prevention
+
+## 🌐 Live Demo
+
+Deploy this project to Vercel for a live demo of the GraphQL Zero Dashboard.
+
+---
+
+**Built with ❤️ using React + Vite + GraphQL Zero**

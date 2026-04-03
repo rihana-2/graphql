@@ -179,111 +179,28 @@ const DashboardStats = () => {
           e.currentTarget.style.boxShadow = '0 4px 16px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6)';
         }}
       >
-        <div className="flex items-center justify-between">
-          <div>
-            <div className="flex items-center gap-3 mb-3">
-              <div 
-                className="icon-container"
-                style={{
-                  width: '48px',
-                  height: '48px',
-                  background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(99, 102, 241, 0.05) 100%)',
-                  borderRadius: '12px',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  border: '1px solid rgba(99, 102, 241, 0.2)'
-                }}
-              >
-                <svg className="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
-                </svg>
-              </div>
-              <div>
-                <div className="text-sm font-medium" style={{ color: '#64748b', letterSpacing: '0.05em' }}>ACTIVE CURATORS</div>
-                <div className="text-2xl font-bold" style={{ color: '#1a202c', fontWeight: '700' }}>
-                  {loading ? '...' : stats.activeCurators}
-                </div>
-              </div>
-            </div>
+        <div className="flex items-center gap-3">
+          <div 
+            className="icon-container"
+            style={{
+              width: '48px',
+              height: '48px',
+              background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(99, 102, 241, 0.05) 100%)',
+              borderRadius: '12px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              border: '1px solid rgba(99, 102, 241, 0.2)'
+            }}
+          >
+            <svg className="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
           </div>
-          
-          <div className="flex -space-x-2">
-            <div 
-              className="user-avatar"
-              style={{
-                width: '32px',
-                height: '32px',
-                background: 'linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)',
-                borderRadius: '50%',
-                border: '2px solid rgba(255, 255, 255, 0.8)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'white',
-                fontSize: '11px',
-                fontWeight: '600',
-                boxShadow: '0 2px 4px rgba(0, 0, 0, 0.1)'
-              }}
-            >
-              JD
-            </div>
-            <div 
-              className="user-avatar"
-              style={{
-                width: '32px',
-                height: '32px',
-                background: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
-                borderRadius: '50%',
-                border: '2px solid rgba(255, 255, 255, 0.8)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'white',
-                fontSize: '11px',
-                fontWeight: '600',
-                boxShadow: '0 2px 4px rgba(0, 0, 0, 0.1)'
-              }}
-            >
-              AS
-            </div>
-            <div 
-              className="user-avatar"
-              style={{
-                width: '32px',
-                height: '32px',
-                background: 'linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)',
-                borderRadius: '50%',
-                border: '2px solid rgba(255, 255, 255, 0.8)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'white',
-                fontSize: '11px',
-                fontWeight: '600',
-                boxShadow: '0 2px 4px rgba(0, 0, 0, 0.1)'
-              }}
-            >
-              MK
-            </div>
-            <div 
-              className="user-avatar more-users"
-              style={{
-                width: '32px',
-                height: '32px',
-                background: 'linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%)',
-                borderRadius: '50%',
-                border: '2px solid rgba(255, 255, 255, 0.8)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: '#6b7280',
-                fontSize: '11px',
-                fontWeight: '600',
-                boxShadow: '0 2px 4px rgba(0, 0, 0, 0.1)'
-              }}
-            >
-              +1
+          <div>
+            <div className="text-sm font-medium" style={{ color: '#64748b', letterSpacing: '0.05em' }}>ACTIVE CURATORS</div>
+            <div className="text-2xl font-bold" style={{ color: '#1a202c', fontWeight: '700' }}>
+              {loading ? '...' : stats.activeCurators}
             </div>
           </div>
         </div>
