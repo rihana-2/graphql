@@ -1,0 +1,16 @@
+.overview-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.overview-container h1 {
+  color: white;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.overview-container p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px;
+}
